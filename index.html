@@ -1,0 +1,2739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pottikkadai Production - Premier Media Production House | Photography & Videography Services</title>
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&family=Lato:wght@300;400;700;900&family=Bebas+Neue&family=Sacramento&family=Dancing+Script:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Announcement Bar */
+        .announcement-bar {
+            background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+            color: #1a1a1a;
+            text-align: center;
+            padding: 0.8rem 2rem;
+            font-weight: 700;
+            font-size: 0.95rem;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1001;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            animation: slideDown 0.5s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .announcement-bar a {
+            color: #591C44;
+            text-decoration: underline;
+            font-weight: 800;
+        }
+
+        .announcement-bar a:hover {
+            color: #1a1a1a;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: rgba(255, 255, 255, 0.98);
+            padding: 1.2rem 0;
+            position: fixed;
+            width: 100%;
+            top: 50px;
+            z-index: 1000;
+            box-shadow: 0 2px 30px rgba(0,0,0,0.08);
+            backdrop-filter: blur(15px);
+        }
+
+        nav {
+            max-width: 1600px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 3rem;
+            gap: 3rem;
+        }
+
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            gap: 3rem;
+            flex: 1;
+            justify-content: flex-end;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background-image: url('logo.jpg');
+            background-size: contain;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: white;
+            border-radius: 8px;
+            padding: 5px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-icon-fallback {
+            width: 55px;
+            height: 55px;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            color: white;
+            font-weight: bold;
+            box-shadow: 0 6px 20px rgba(89, 28, 68, 0.4);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .logo-text h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.2rem;
+            font-weight: 400;
+            color: #1a1a1a;
+            letter-spacing: 0px;
+            line-height: 1;
+        }
+
+        .logo-text h1 .productions {
+            font-family: 'Lato', sans-serif;
+            font-size: 1rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            display: block;
+            margin-top: -5px;
+        }
+
+        .logo-text p {
+            font-size: 0.7rem;
+            color: #666;
+            text-transform: none;
+            letter-spacing: 1.5px;
+            font-weight: 400;
+            font-family: 'Lato', sans-serif;
+            margin-top: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2.5rem;
+            margin: 0;
+            padding: 0;
+        }
+
+        nav ul a {
+            color: #333;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        nav ul a:hover {
+            color: #591C44;
+        }
+
+        .contact-btn-wrapper {
+            margin-left: auto;
+        }
+
+        .contact-btn {
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            color: white !important;
+            padding: 0.9rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            box-shadow: 0 4px 15px rgba(89, 28, 68, 0.3);
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(89, 28, 68, 0.5);
+            color: white !important;
+        }
+
+        /* Hero Section */
+        .hero {
+            background:
+                linear-gradient(135deg, rgba(26, 26, 26, 0.92) 0%, rgba(45, 45, 45, 0.92) 100%),
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 40px, rgba(255,255,255,0.02) 41px),
+                repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 40px, rgba(255,255,255,0.02) 41px),
+                linear-gradient(90deg, #1a1a1a 0%, #2d2d2d 100%);
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 230px 3rem 140px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 30% 50%, rgba(139, 45, 92, 0.3) 0%, transparent 50%);
+        }
+
+        .hero-logo-watermark {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            width: 150px;
+            opacity: 0.15;
+            z-index: 0;
+            filter: brightness(1.5);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 0.6rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .hero h2 {
+            font-size: 5.5rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            line-height: 1.2;
+            letter-spacing: 0px;
+            text-transform: none;
+        }
+
+        .hero h2 .subtitle {
+            font-family: 'Lato', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 300;
+            letter-spacing: 5px;
+            display: block;
+            margin-top: 10px;
+        }
+
+        .hero p {
+            font-size: 1.4rem;
+            margin-bottom: 3rem;
+            color: rgba(255,255,255,0.9);
+            font-weight: 300;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1.3rem 3.5rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-size: 1.05rem;
+        }
+
+        .cta-primary {
+            background: white;
+            color: #591C44;
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(255, 255, 255, 0.4);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background: rgba(255,255,255,0.1);
+        }
+
+        .cta-instagram {
+            border-color: #E1306C !important;
+            color: #E1306C !important;
+        }
+
+        .cta-instagram:hover {
+            background: linear-gradient(135deg, #E1306C 0%, #C13584 50%, #833AB4 100%) !important;
+            color: white !important;
+            border-color: transparent !important;
+        }
+
+        .cta-youtube {
+            border-color: #FF0000 !important;
+            color: #FF0000 !important;
+        }
+
+        .cta-youtube:hover {
+            background: #FF0000 !important;
+            color: white !important;
+            border-color: transparent !important;
+        }
+
+        .cta-studio {
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%) !important;
+            border: none !important;
+            color: white !important;
+        }
+
+        .cta-studio:hover {
+            background: linear-gradient(135deg, #8B2D5C 0%, #A64D79 100%) !important;
+        }
+
+        /* Trust Indicators */
+        .trust-badges {
+            background: white;
+            padding: 3rem 3rem;
+            box-shadow: 0 -10px 40px rgba(0,0,0,0.1);
+        }
+
+        .trust-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .trust-item {
+            padding: 1rem;
+        }
+
+        .trust-number {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #591C44;
+            font-family: 'Lato', sans-serif;
+            margin-bottom: 0.5rem;
+            letter-spacing: 0.5px;
+        }
+
+        .trust-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 120px 3rem;
+            background:
+                repeating-linear-gradient(90deg, rgba(0,0,0,0.01) 0px, transparent 1px, transparent 80px, rgba(0,0,0,0.01) 81px),
+                repeating-linear-gradient(0deg, rgba(0,0,0,0.01) 0px, transparent 1px, transparent 80px, rgba(0,0,0,0.01) 81px),
+                linear-gradient(180deg, #fafafa 0%, #ffffff 100%);
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 5rem;
+        }
+
+        .section-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-header h2 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            color: #1a1a1a;
+            letter-spacing: 0px;
+            text-transform: none;
+            line-height: 1.2;
+        }
+
+        .section-header h2 .section-subtitle {
+            font-family: 'Lato', sans-serif;
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            display: block;
+            margin-top: 5px;
+            text-transform: uppercase;
+        }
+
+        .section-header p {
+            font-size: 1.2rem;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .services-grid {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
+            gap: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 25px 60px rgba(89, 28, 68, 0.15);
+        }
+
+        .service-image {
+            height: 250px;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 50%, #A64D79 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-image::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><circle cx="100" cy="100" r="80" fill="rgba(255,255,255,0.08)"/><circle cx="300" cy="250" r="100" fill="rgba(255,255,255,0.06)"/><circle cx="200" cy="300" r="60" fill="rgba(255,255,255,0.07)"/></svg>');
+            opacity: 0.6;
+        }
+
+        .service-icon {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 5rem;
+            opacity: 0.9;
+        }
+
+        .service-content {
+            padding: 2.5rem;
+        }
+
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #1a1a1a;
+            font-family: 'Lato', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .service-card p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-price {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-top: 1.5rem;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        .price-tag {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #591C44;
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.3px;
+        }
+
+        .price-detail {
+            font-size: 0.85rem;
+            color: #999;
+        }
+
+        .service-link {
+            color: #591C44;
+            font-weight: 600;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        .service-link:hover {
+            text-decoration: underline;
+        }
+
+        /* Pulse Animation */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 0 10px rgba(255, 215, 0, 0);
+            }
+        }
+
+        /* Rental Studio Section */
+        .rental-studio {
+            padding: 120px 3rem;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 50%, #A64D79 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .rental-studio::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: repeating-linear-gradient(
+                90deg,
+                rgba(255,255,255,0.03) 0px,
+                transparent 1px,
+                transparent 60px,
+                rgba(255,255,255,0.03) 61px
+            );
+        }
+
+        .rental-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .rental-text h2 {
+            font-size: 4.5rem;
+            margin-bottom: 2rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            line-height: 1.2;
+        }
+
+        .rental-text h2 .rental-subtitle {
+            font-family: 'Lato', sans-serif;
+            font-size: 2rem;
+            font-weight: 300;
+            letter-spacing: 4px;
+            display: block;
+            margin-top: 10px;
+            text-transform: uppercase;
+        }
+
+        .rental-text p {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .rental-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .rental-feature {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .rental-feature-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .rental-feature-text h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+            font-family: 'Lato', sans-serif;
+        }
+
+        .rental-feature-text p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            margin: 0;
+        }
+
+        .rental-image-section {
+            position: relative;
+        }
+
+        .rental-image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1.5rem;
+        }
+
+        .rental-img-box {
+            height: 200px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0.05) 100%);
+            border-radius: 15px;
+            border: 2px solid rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3rem;
+            transition: all 0.3s;
+        }
+
+        .rental-img-box:hover {
+            transform: translateY(-10px);
+            border-color: rgba(255,255,255,0.4);
+        }
+
+        .rental-img-box:first-child {
+            grid-column: 1 / -1;
+            height: 250px;
+        }
+
+        .rental-cta {
+            margin-top: 3rem;
+        }
+
+        .rental-button {
+            display: inline-block;
+            background: white;
+            color: #591C44;
+            padding: 1.3rem 3.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.15rem;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .rental-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        /* Portfolio Section */
+        .portfolio {
+            padding: 120px 3rem;
+            background:
+                repeating-linear-gradient(90deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 60px, rgba(255,255,255,0.02) 61px),
+                repeating-linear-gradient(0deg, rgba(255,255,255,0.02) 0px, transparent 1px, transparent 60px, rgba(255,255,255,0.02) 61px),
+                linear-gradient(135deg, #0d0d0d 0%, #1a1a1a 50%, #0d0d0d 100%);
+            color: white;
+        }
+
+        .portfolio-grid {
+            max-width: 1400px;
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+            gap: 2.5rem;
+        }
+
+        .portfolio-item {
+            position: relative;
+            height: 450px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+            cursor: pointer;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .portfolio-item.wedding {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1606800052052-a08af7148866?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item.commercial {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item.events {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item.fashion {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item.music {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item.products {
+            background-image: linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.7) 100%),
+                              url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=600&fit=crop');
+        }
+
+        .portfolio-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: transparent;
+            transition: background 0.4s;
+        }
+
+        .portfolio-item::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.8) 100%);
+            transition: all 0.4s;
+        }
+
+        .portfolio-item:hover::before {
+            background: rgba(89, 28, 68, 0.3);
+        }
+
+        .portfolio-item:hover::after {
+            background: linear-gradient(180deg, rgba(89, 28, 68, 0.5) 0%, rgba(0,0,0,0.9) 100%);
+        }
+
+        .portfolio-content {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 3rem;
+            color: white;
+            z-index: 1;
+            transform: translateY(20px);
+            transition: transform 0.4s;
+        }
+
+        .portfolio-item:hover .portfolio-content {
+            transform: translateY(0);
+        }
+
+        .portfolio-category {
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 0.5rem;
+            opacity: 0.8;
+        }
+
+        .portfolio-content h3 {
+            font-size: 2rem;
+            margin-bottom: 0.8rem;
+            font-family: 'Lato', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .portfolio-content p {
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            padding: 120px 3rem;
+            background: white;
+        }
+
+        .testimonials-grid {
+            max-width: 1400px;
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 350px), 1fr));
+            gap: 3rem;
+        }
+
+        .testimonial-card {
+            background: linear-gradient(135deg, #fafafa 0%, #ffffff 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.06);
+            position: relative;
+            transition: all 0.3s;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(89, 28, 68, 0.12);
+        }
+
+        .quote-icon {
+            font-size: 4rem;
+            color: #591C44;
+            opacity: 0.15;
+            position: absolute;
+            top: 2rem;
+            right: 2rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .testimonial-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .stars {
+            color: #FFB800;
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 1.3rem;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .author-info h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.2rem;
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.3px;
+        }
+
+        .author-info p {
+            font-size: 0.9rem;
+            color: #999;
+        }
+
+        /* Why Choose Us Section */
+        .why-choose {
+            padding: 120px 3rem;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            color: white;
+        }
+
+        .features-grid {
+            max-width: 1400px;
+            margin: 4rem auto 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+            gap: 3rem;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 2.5rem;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            background: rgba(255,255,255,0.15);
+            transform: translateY(-10px);
+        }
+
+        .feature-icon {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-family: 'Lato', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .feature-card p {
+            line-height: 1.8;
+            opacity: 0.9;
+        }
+
+        /* Instagram Section */
+        .instagram-section {
+            padding: 100px 3rem;
+            background: linear-gradient(135deg, #E1306C 0%, #C13584 50%, #833AB4 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .instagram-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .instagram-section h2 {
+            font-size: 4rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            letter-spacing: 0px;
+        }
+
+        .instagram-section p {
+            font-size: 1.3rem;
+            margin-bottom: 3rem;
+            opacity: 0.95;
+            line-height: 1.8;
+        }
+
+        .instagram-button {
+            display: inline-block;
+            background: white;
+            color: #E1306C;
+            padding: 1.3rem 3.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            font-size: 1.2rem;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .instagram-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+
+        .instagram-icon {
+            font-size: 2rem;
+            margin-right: 0.5rem;
+        }
+
+        .instagram-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 120px 3rem;
+            background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
+        }
+
+        .contact-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .contact-info-section h2 {
+            font-size: 4rem;
+            margin-bottom: 2rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            color: #1a1a1a;
+            line-height: 1.3;
+            letter-spacing: 0px;
+        }
+
+        .contact-info-section p {
+            font-size: 1.15rem;
+            color: #666;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+        }
+
+        .location-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            color: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .contact-cards {
+            display: grid;
+            gap: 2rem;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            transition: all 0.3s;
+        }
+
+        .contact-card:hover {
+            transform: translateX(10px);
+            box-shadow: 0 15px 50px rgba(89, 28, 68, 0.15);
+        }
+
+        .contact-card-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            flex-shrink: 0;
+        }
+
+        .contact-card-content h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.5rem;
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-card-content p {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #591C44;
+            margin: 0;
+            font-family: 'Lato', sans-serif;
+            letter-spacing: 0.5px;
+        }
+
+        .contact-card-content a {
+            color: #591C44;
+            text-decoration: none;
+        }
+
+        .contact-card-content a:hover {
+            text-decoration: underline;
+        }
+
+        .cta-box {
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 20px 60px rgba(89, 28, 68, 0.3);
+        }
+
+        .cta-box h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            letter-spacing: 0px;
+        }
+
+        .cta-box p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-box-button {
+            display: inline-block;
+            background: white;
+            color: #591C44;
+            padding: 1.2rem 3rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.3s;
+        }
+
+        .cta-box-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 30px rgba(255,255,255,0.3);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 4rem 3rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-logo {
+            max-width: 280px;
+            margin-bottom: 1.5rem;
+            filter: brightness(1.1);
+        }
+
+        .footer-section h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-family: 'Lato', sans-serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        .footer-section p {
+            color: #999;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section a {
+            color: #999;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-section a:hover {
+            color: #8B2D5C;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-links a {
+            width: 45px;
+            height: 45px;
+            background: rgba(89, 28, 68, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            transform: translateY(-3px);
+        }
+
+        .cta-box .social-links a {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .cta-box .social-links a:hover {
+            background: white;
+            border-color: white;
+        }
+
+        .footer-bottom {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            text-align: center;
+            color: #666;
+        }
+
+        /* Mobile Menu Button */
+        .mobile-menu-btn {
+            display: none;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 30px;
+            height: 22px;
+            cursor: pointer;
+            z-index: 1002;
+        }
+
+        .mobile-menu-btn span {
+            display: block;
+            width: 100%;
+            height: 3px;
+            background: #591C44;
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .mobile-menu-btn.active span:nth-child(1) {
+            transform: rotate(45deg) translate(6px, 6px);
+        }
+
+        .mobile-menu-btn.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .mobile-menu-btn.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(6px, -6px);
+        }
+
+        /* Mobile Navigation Overlay */
+        .mobile-nav-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .mobile-nav-overlay.active {
+            opacity: 1;
+        }
+
+        /* Mobile Navigation Menu */
+        .mobile-nav {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 80%;
+            max-width: 320px;
+            height: 100vh;
+            background: white;
+            z-index: 1001;
+            padding: 100px 2rem 2rem;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+            transition: right 0.3s ease;
+            overflow-y: auto;
+        }
+
+        .mobile-nav.active {
+            right: 0;
+        }
+
+        .mobile-nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .mobile-nav ul li {
+            margin-bottom: 1.5rem;
+        }
+
+        .mobile-nav ul a {
+            color: #333;
+            text-decoration: none;
+            font-size: 1.2rem;
+            font-weight: 600;
+            font-family: 'Montserrat', sans-serif;
+            display: block;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            transition: color 0.3s;
+        }
+
+        .mobile-nav ul a:hover {
+            color: #591C44;
+        }
+
+        .mobile-nav .mobile-contact-btn {
+            display: block;
+            background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%);
+            color: white;
+            text-align: center;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            font-weight: 700;
+            text-decoration: none;
+            margin-top: 2rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .mobile-menu-btn {
+                display: flex;
+            }
+
+            .mobile-nav-overlay,
+            .mobile-nav {
+                display: block;
+            }
+
+            .nav-menu ul {
+                display: none;
+            }
+
+            .contact-btn-wrapper {
+                display: none;
+            }
+
+            .contact-btn {
+                padding: 0.7rem 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .hero h2 {
+                font-size: 3rem;
+            }
+
+            .hero h2 .subtitle {
+                font-size: 1.5rem;
+                letter-spacing: 3px;
+            }
+
+            .section-header h2 {
+                font-size: 2.8rem;
+            }
+
+            .section-header h2 .section-subtitle {
+                font-size: 1.2rem;
+                letter-spacing: 2px;
+            }
+
+            .contact-wrapper,
+            .footer-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .portfolio-grid,
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .rental-content {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .rental-text h2 {
+                font-size: 3rem;
+            }
+
+            .rental-text h2 .rental-subtitle {
+                font-size: 1.3rem;
+                letter-spacing: 2px;
+            }
+
+            .rental-features {
+                grid-template-columns: 1fr;
+            }
+
+            .section-header h2 {
+                font-size: 2.5rem;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .instagram-section h2 {
+                font-size: 3rem;
+            }
+
+            .contact-info-section h2 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .announcement-bar {
+                font-size: 0.75rem;
+                padding: 0.6rem 1rem;
+                line-height: 1.4;
+            }
+
+            header {
+                top: 42px;
+                padding: 0.8rem 0;
+            }
+
+            nav {
+                padding: 0 1rem;
+            }
+
+            .logo-icon {
+                width: 45px;
+                height: 45px;
+            }
+
+            .logo-text h1 {
+                font-size: 1.5rem;
+            }
+
+            .logo-text h1 .productions {
+                font-size: 0.7rem;
+                letter-spacing: 2px;
+            }
+
+            .logo-text p {
+                font-size: 0.6rem;
+                display: none;
+            }
+
+            .hero {
+                padding: 180px 1.5rem 80px;
+            }
+
+            .hero-badge {
+                font-size: 0.7rem;
+                padding: 0.5rem 1rem;
+                line-height: 1.5;
+            }
+
+            .hero h2 {
+                font-size: 2.5rem;
+            }
+
+            .hero h2 .subtitle {
+                font-size: 1rem;
+                letter-spacing: 2px;
+            }
+
+            .hero p {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .cta-button {
+                padding: 1rem 2rem;
+                font-size: 0.95rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            .trust-badges {
+                padding: 2rem 1.5rem;
+            }
+
+            .trust-content {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+
+            .trust-number {
+                font-size: 2rem;
+            }
+
+            .trust-label {
+                font-size: 0.85rem;
+            }
+
+            .services, .portfolio, .contact, .testimonials, .why-choose {
+                padding: 60px 1.5rem;
+            }
+
+            .section-header {
+                margin-bottom: 3rem;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .section-header h2 .section-subtitle {
+                font-size: 0.9rem;
+                letter-spacing: 1.5px;
+            }
+
+            .section-header p {
+                font-size: 1rem;
+            }
+
+            .services-grid {
+                gap: 2rem;
+            }
+
+            .service-card {
+                border-radius: 15px;
+            }
+
+            .service-image {
+                height: 180px;
+            }
+
+            .service-icon {
+                font-size: 3.5rem;
+            }
+
+            .service-content {
+                padding: 1.5rem;
+            }
+
+            .service-card h3 {
+                font-size: 1.4rem;
+            }
+
+            .service-card p {
+                font-size: 0.9rem;
+            }
+
+            .price-tag {
+                font-size: 1.2rem;
+            }
+
+            .rental-studio {
+                padding: 60px 1.5rem;
+            }
+
+            .rental-text h2 {
+                font-size: 2.2rem;
+            }
+
+            .rental-text h2 .rental-subtitle {
+                font-size: 1rem;
+                letter-spacing: 2px;
+            }
+
+            .rental-text p {
+                font-size: 1rem;
+            }
+
+            .rental-feature-icon {
+                font-size: 1.5rem;
+            }
+
+            .rental-feature-text h4 {
+                font-size: 1rem;
+            }
+
+            .rental-feature-text p {
+                font-size: 0.85rem;
+            }
+
+            .rental-cta {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .rental-button {
+                padding: 1rem 2rem;
+                font-size: 1rem;
+                text-align: center;
+                margin-left: 0 !important;
+            }
+
+            .rental-image-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+
+            .rental-img-box {
+                height: 150px;
+            }
+
+            .rental-img-box:first-child {
+                grid-column: 1;
+                height: 150px;
+            }
+
+            .portfolio-grid {
+                gap: 1.5rem;
+            }
+
+            .portfolio-item {
+                height: 300px;
+                border-radius: 15px;
+            }
+
+            .portfolio-content {
+                padding: 1.5rem;
+            }
+
+            .portfolio-content h3 {
+                font-size: 1.5rem;
+            }
+
+            .testimonials-grid {
+                gap: 1.5rem;
+            }
+
+            .testimonial-card {
+                padding: 2rem;
+                border-radius: 15px;
+            }
+
+            .testimonial-text {
+                font-size: 1rem;
+            }
+
+            .author-avatar {
+                width: 50px;
+                height: 50px;
+                font-size: 1.1rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+
+            .feature-card {
+                padding: 2rem;
+            }
+
+            .feature-icon {
+                font-size: 2.5rem;
+            }
+
+            .feature-card h3 {
+                font-size: 1.3rem;
+            }
+
+            .instagram-section {
+                padding: 60px 1.5rem;
+            }
+
+            .instagram-section h2 {
+                font-size: 2.5rem;
+            }
+
+            .instagram-section p {
+                font-size: 1rem;
+            }
+
+            .instagram-button {
+                padding: 1rem 2rem;
+                font-size: 1rem;
+            }
+
+            .contact-info-section h2 {
+                font-size: 2.5rem;
+            }
+
+            .contact-info-section p {
+                font-size: 1rem;
+            }
+
+            .contact-card {
+                padding: 1.5rem;
+                flex-direction: column;
+                text-align: center;
+                gap: 1rem;
+            }
+
+            .contact-card-icon {
+                width: 60px;
+                height: 60px;
+                font-size: 1.5rem;
+            }
+
+            .contact-card-content p {
+                font-size: 1.1rem;
+            }
+
+            .cta-box {
+                padding: 2rem;
+            }
+
+            .cta-box h3 {
+                font-size: 1.8rem;
+            }
+
+            footer {
+                padding: 3rem 1.5rem 1.5rem;
+            }
+
+            .footer-content {
+                gap: 2rem;
+            }
+
+            .footer-section h3 {
+                font-size: 1.2rem;
+            }
+
+            .footer-logo {
+                max-width: 180px;
+            }
+
+            .social-links a {
+                width: 40px;
+                height: 40px;
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .announcement-bar {
+                font-size: 0.65rem;
+                padding: 0.5rem 0.8rem;
+            }
+
+            header {
+                top: 38px;
+            }
+
+            .logo-container {
+                gap: 0.5rem;
+            }
+
+            .logo-icon {
+                width: 38px;
+                height: 38px;
+            }
+
+            .logo-text h1 {
+                font-size: 1.2rem;
+            }
+
+            .logo-text h1 .productions {
+                font-size: 0.6rem;
+            }
+
+            .hero {
+                padding: 160px 1rem 60px;
+            }
+
+            .hero-badge {
+                font-size: 0.6rem;
+                padding: 0.4rem 0.8rem;
+            }
+
+            .hero h2 {
+                font-size: 2rem;
+            }
+
+            .hero h2 .subtitle {
+                font-size: 0.85rem;
+                letter-spacing: 1.5px;
+            }
+
+            .hero p {
+                font-size: 0.9rem;
+            }
+
+            .cta-button {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.85rem;
+            }
+
+            .hero-logo-watermark {
+                width: 60px;
+                bottom: 15px;
+                right: 15px;
+            }
+
+            .trust-badges {
+                padding: 1.5rem 1rem;
+            }
+
+            .trust-content {
+                gap: 1rem;
+            }
+
+            .trust-number {
+                font-size: 1.6rem;
+            }
+
+            .trust-label {
+                font-size: 0.75rem;
+            }
+
+            .services, .portfolio, .contact, .testimonials, .why-choose {
+                padding: 50px 1rem;
+            }
+
+            .section-header h2 {
+                font-size: 1.8rem;
+            }
+
+            .section-header h2 .section-subtitle {
+                font-size: 0.8rem;
+            }
+
+            .section-header p {
+                font-size: 0.9rem;
+            }
+
+            .service-image {
+                height: 150px;
+            }
+
+            .service-icon {
+                font-size: 3rem;
+            }
+
+            .service-content {
+                padding: 1.2rem;
+            }
+
+            .service-card h3 {
+                font-size: 1.2rem;
+            }
+
+            .rental-studio {
+                padding: 50px 1rem;
+            }
+
+            .rental-text h2 {
+                font-size: 1.8rem;
+            }
+
+            .rental-text h2 .rental-subtitle {
+                font-size: 0.85rem;
+            }
+
+            .rental-button {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            .portfolio-item {
+                height: 250px;
+            }
+
+            .portfolio-content h3 {
+                font-size: 1.3rem;
+            }
+
+            .testimonial-card {
+                padding: 1.5rem;
+            }
+
+            .quote-icon {
+                font-size: 3rem;
+                top: 1rem;
+                right: 1rem;
+            }
+
+            .testimonial-text {
+                font-size: 0.9rem;
+            }
+
+            .instagram-section {
+                padding: 50px 1rem;
+            }
+
+            .instagram-section h2 {
+                font-size: 2rem;
+            }
+
+            .instagram-buttons {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .instagram-button {
+                padding: 0.9rem 1.5rem;
+                font-size: 0.9rem;
+                width: 100%;
+                text-align: center;
+            }
+
+            .contact-info-section h2 {
+                font-size: 2rem;
+            }
+
+            .cta-box h3 {
+                font-size: 1.5rem;
+            }
+
+            .cta-box-button {
+                padding: 1rem 2rem;
+                font-size: 0.9rem;
+            }
+
+            footer {
+                padding: 2rem 1rem 1rem;
+            }
+
+            .footer-section p {
+                font-size: 0.85rem;
+            }
+
+            .footer-bottom p {
+                font-size: 0.75rem;
+            }
+        }
+
+        /* Fix for touch devices */
+        @media (hover: none) {
+            .service-card:hover,
+            .portfolio-item:hover,
+            .testimonial-card:hover,
+            .feature-card:hover,
+            .contact-card:hover {
+                transform: none;
+            }
+
+            .portfolio-item .portfolio-content {
+                transform: translateY(0);
+            }
+        }
+
+        /* Prevent body scroll when mobile menu is open */
+        body.menu-open {
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body>
+    <div class="announcement-bar">
+        🎬 NEW: Professional Studio Space Now Available for Rent in Coimbatore!
+        <a href="#rental-studio">Book Now</a> |
+        <a href="https://www.youtube.com/shorts/jr0yIa5m9qA" target="_blank">Watch Tour</a>
+    </div>
+
+    <header>
+        <nav>
+            <div class="logo-container">
+                <div class="logo-icon"></div>
+                <div class="logo-text">
+                    <h1>Pottikkadai<span class="productions">Productions</span></h1>
+                    <p>Media Production House</p>
+                </div>
+            </div>
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#rental-studio" style="color: #591C44; font-weight: 700;">StudioRental</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                </ul>
+                <div class="contact-btn-wrapper">
+                    <a href="#contact" class="contact-btn">Contact Us</a>
+                </div>
+            </div>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+    <nav class="mobile-nav" id="mobileNav">
+        <ul>
+            <li><a href="#home" class="mobile-nav-link">Home</a></li>
+            <li><a href="#services" class="mobile-nav-link">Services</a></li>
+            <li><a href="#rental-studio" class="mobile-nav-link" style="color: #591C44; font-weight: 700;">StudioRental</a></li>
+            <li><a href="#portfolio" class="mobile-nav-link">Portfolio</a></li>
+            <li><a href="#testimonials" class="mobile-nav-link">Reviews</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="tel:9976405090" class="mobile-contact-btn">Call: 9976405090</a>
+    </nav>
+
+    <section id="home" class="hero">
+        <img src="e1.png" alt="Pottikkadai Productions" class="hero-logo-watermark">
+        <div class="hero-content">
+            <div class="hero-badge">Coimbatore's Premier Media Production House | StudioRental Available | 5000+ Projects | 1000+ Happy Clients</div>
+            <h2>Capturing Moments<span class="subtitle">CREATING MEMORIES</span></h2>
+            <p>Professional photography and videography services in Coimbatore and across Tamil Nadu. Specializing in Indian weddings, events, corporate projects, and creative content that tells your unique story.</p>
+            <div class="cta-buttons">
+                <a href="tel:9976405090" class="cta-button cta-primary">Call Now: 9976405090</a>
+                <a href="#rental-studio" class="cta-button cta-secondary" style="background: linear-gradient(135deg, #591C44 0%, #8B2D5C 100%); border: none; color: white;">StudioRental 🎬</a>
+                <a href="https://www.instagram.com/pottikkadaiproductions?igsh=MWV6YWd1NG9ncDcxeQ==" target="_blank" class="cta-button cta-secondary cta-instagram">Instagram 📷</a>
+                <a href="https://www.youtube.com/@pottikkadaiproductions4663" target="_blank" class="cta-button cta-secondary" style="border-color: #FF0000; color: #FF0000;">YouTube 📹</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-badges">
+        <div class="trust-content">
+            <div class="trust-item">
+                <div class="trust-number">5000+</div>
+                <div class="trust-label">Projects Completed</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">1000+</div>
+                <div class="trust-label">Happy Clients</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">4.9★</div>
+                <div class="trust-label">Average Rating</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">20+</div>
+                <div class="trust-label">Cities Covered</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">8+</div>
+                <div class="trust-label">Years Experience</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="section-header">
+            <div class="section-badge">Our Services</div>
+            <h2>Professional Media Production<span class="section-subtitle">FOR EVERY OCCASION</span></h2>
+            <p>From intimate gatherings to grand celebrations, we offer comprehensive photography and videography services tailored to your unique vision and budget.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">💍</div>
+                </div>
+                <div class="service-content">
+                    <h3>Indian Wedding Photography</h3>
+                    <p>Cinematic coverage of traditional Indian weddings including Mehendi, Sangeet, Haldi, wedding ceremonies, and receptions. We capture every precious moment of your multi-day celebration with artistic excellence and cultural sensitivity.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹60,000 - ₹1,50,000</div>
+                            <div class="price-detail">Multi-day coverage</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">🌅</div>
+                </div>
+                <div class="service-content">
+                    <h3>Pre-Wedding Shoots</h3>
+                    <p>Creative pre-wedding photography at stunning locations across Coimbatore including Ooty, Valparai, Kodaikanal, and other scenic spots in Tamil Nadu. Tell your love story through beautifully composed images that capture your unique chemistry and personality.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹20,000 - ₹50,000</div>
+                            <div class="price-detail">Multiple locations</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">🎉</div>
+                </div>
+                <div class="service-content">
+                    <h3>Event Coverage</h3>
+                    <p>Professional coverage for birthdays, anniversaries, corporate events, and celebrations. Multi-camera setups and expert editing for unforgettable event documentation.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹15,000 - ₹40,000</div>
+                            <div class="price-detail">Per event</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">🏢</div>
+                </div>
+                <div class="service-content">
+                    <h3>Corporate Videos</h3>
+                    <p>Professional corporate videography including promotional videos, training content, product launches, and company profiles that elevate your brand presence.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹7,000 - ₹10,000</div>
+                            <div class="price-detail">Per day shoot</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">👶</div>
+                </div>
+                <div class="service-content">
+                    <h3>Maternity & Baby Shoots</h3>
+                    <p>Gentle, artistic photography for expecting mothers and newborns. We create timeless portraits that celebrate the beauty of motherhood and childhood innocence.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹10,000 - ₹25,000</div>
+                            <div class="price-detail">Studio or outdoor</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">📦</div>
+                </div>
+                <div class="service-content">
+                    <h3>Product Photography</h3>
+                    <p>High-quality product photography for e-commerce, catalogs, and advertising. Professional lighting and styling that makes your products stand out and drive sales.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹5,000 - ₹15,000</div>
+                            <div class="price-detail">Per product range</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">🎵</div>
+                </div>
+                <div class="service-content">
+                    <h3>Music Videos</h3>
+                    <p>Creative music video production with innovative concepts and cinematography. From concept development to post-production, we bring your musical vision to life.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹30,000 - ₹80,000</div>
+                            <div class="price-detail">Full production</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">🎨</div>
+                </div>
+                <div class="service-content">
+                    <h3>Fashion Portfolios</h3>
+                    <p>Professional fashion photography for models, designers, and brands. Creative direction, styling, and expert editing to create portfolio-worthy images.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹12,000 - ₹35,000</div>
+                            <div class="price-detail">Per session</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="service-image">
+                    <div class="service-icon">✈️</div>
+                </div>
+                <div class="service-content">
+                    <h3>Drone Videography</h3>
+                    <p>Stunning aerial photography and videography for events, real estate, and commercial projects. Capture breathtaking perspectives that elevate your content.</p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹15,000 - ₹40,000</div>
+                            <div class="price-detail">Per shoot</div>
+                        </div>
+                        <a href="#contact" class="service-link">Get Quote →</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="service-card" style="border: 3px solid #591C44; position: relative; box-shadow: 0 15px 50px rgba(89, 28, 68, 0.3);">
+                <div style="position: absolute; top: -15px; left: 20px; background: #FFD700; color: #1a1a1a; padding: 0.5rem 1.5rem; border-radius: 50px; font-size: 0.85rem; font-weight: 800; letter-spacing: 1px; animation: pulse 2s infinite;">✨ NOW AVAILABLE</div>
+                <div class="service-image" style="background: linear-gradient(135deg, #591C44 0%, #8B2D5C 50%, #A64D79 100%);">
+                    <div class="service-icon">🎬</div>
+                </div>
+                <div class="service-content">
+                    <h3>StudioRental Space</h3>
+                    <p>Professional photography and videography studio NOW AVAILABLE for rent in Coimbatore. Fully equipped with lighting, backdrops, and props. Perfect for product shoots, portraits, and content creation.</p>
+                    <p style="margin-top: 1rem; font-size: 0.9rem; color: #591C44; font-weight: 600;">📹 <a href="https://www.youtube.com/shorts/jr0yIa5m9qA" target="_blank" style="color: #591C44; text-decoration: underline;">Watch studio tour</a></p>
+                    <div class="service-price">
+                        <div>
+                            <div class="price-tag">₹2,000 - ₹8,000</div>
+                            <div class="price-detail">Per day rental</div>
+                        </div>
+                        <a href="#rental-studio" class="service-link">Learn More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="rental-studio" class="rental-studio">
+        <div class="rental-content">
+            <div class="rental-text">
+                <div style="display: inline-block; background: #FFD700; color: #1a1a1a; padding: 0.6rem 1.5rem; border-radius: 50px; font-size: 0.9rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: 1px; animation: pulse 2s infinite;">✨ NOW AVAILABLE FOR RENT ✨</div>
+                <h2>Professional Studio Space<span class="rental-subtitle">IN COIMBATORE</span></h2>
+                <p>Looking for a professional space to bring your creative vision to life? Our fully-equipped studio in Coimbatore is now available for rent! Whether you're shooting products, portraits, or creating content, we have everything you need.</p>
+                <p style="margin-top: 1rem; font-size: 1.1rem; font-weight: 600; color: rgba(255,255,255,0.95);">📹 <a href="https://www.youtube.com/shorts/jr0yIa5m9qA" target="_blank" style="color: #FFD700; text-decoration: underline;">Watch our studio tour on YouTube!</a></p>
+
+                <div class="rental-features">
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">💡</div>
+                        <div class="rental-feature-text">
+                            <h4>Professional Lighting</h4>
+                            <p>Studio lights, softboxes, reflectors</p>
+                        </div>
+                    </div>
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">🎨</div>
+                        <div class="rental-feature-text">
+                            <h4>Multiple Backdrops</h4>
+                            <p>White, black, colored & textured</p>
+                        </div>
+                    </div>
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">📷</div>
+                        <div class="rental-feature-text">
+                            <h4>Equipment Available</h4>
+                            <p>Cameras, tripods, accessories</p>
+                        </div>
+                    </div>
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">🪑</div>
+                        <div class="rental-feature-text">
+                            <h4>Props & Furniture</h4>
+                            <p>Variety of props for styling</p>
+                        </div>
+                    </div>
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">❄️</div>
+                        <div class="rental-feature-text">
+                            <h4>Air Conditioned</h4>
+                            <p>Comfortable environment</p>
+                        </div>
+                    </div>
+                    <div class="rental-feature">
+                        <div class="rental-feature-icon">🅿️</div>
+                        <div class="rental-feature-text">
+                            <h4>Parking Available</h4>
+                            <p>Convenient access</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(255,255,255,0.1); padding: 2rem; border-radius: 15px; margin-top: 2rem; border-left: 4px solid #FFD700;">
+                    <h4 style="font-size: 1.3rem; margin-bottom: 1rem; font-family: 'Lato', sans-serif; font-weight: 700;">Booking Information</h4>
+                    <ul style="list-style: none; padding: 0; margin: 0;">
+                        <li style="margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0;">✓</span> Available 7 days a week
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0;">✓</span> Hourly & full-day bookings
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0;">✓</span> Flexible timing slots
+                        </li>
+                        <li style="margin-bottom: 0.8rem; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0;">✓</span> Equipment included in rental
+                        </li>
+                        <li style="margin-bottom: 0; padding-left: 1.5rem; position: relative;">
+                            <span style="position: absolute; left: 0;">✓</span> Technical support available
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="rental-cta">
+                    <a href="tel:9976405090" class="rental-button">📞 Book Studio Now: +91 9976405090</a>
+                    <a href="https://www.youtube.com/shorts/jr0yIa5m9qA" target="_blank" class="rental-button" style="background: #FF0000; margin-left: 1rem; margin-top: 1rem;">📹 Watch Tour Video</a>
+                </div>
+            </div>
+
+            <div class="rental-image-section">
+                <div style="position: relative; width: 100%; padding-bottom: 177.78%; background: rgba(0,0,0,0.3); border-radius: 20px; overflow: hidden; margin-bottom: 1.5rem; border: 3px solid rgba(255,255,255,0.3);">
+                    <iframe
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                        src="https://www.youtube.com/embed/jr0yIa5m9qA"
+                        title="StudioRental Space - Pottikkadai Productions"
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="rental-image-grid">
+                    <div class="rental-img-box">💡</div>
+                    <div class="rental-img-box">📸</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <div class="section-header">
+            <div class="section-badge">Our Work</div>
+            <h2>Portfolio That Speaks<span class="section-subtitle">FOR OUR EXCELLENCE</span></h2>
+            <p>Explore our diverse collection of projects showcasing our passion for storytelling through visual media.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item wedding">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Wedding</div>
+                    <h3>Indian Weddings</h3>
+                    <p>Cinematic coverage of traditional Indian weddings, grand celebrations, and multi-day ceremonies with stunning visuals and emotional storytelling.</p>
+                </div>
+            </div>
+            <div class="portfolio-item commercial">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Commercial</div>
+                    <h3>Brand Stories</h3>
+                    <p>Compelling commercial content that drives engagement and builds brand identity.</p>
+                </div>
+            </div>
+            <div class="portfolio-item events">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Events</div>
+                    <h3>Corporate Events</h3>
+                    <p>Professional coverage of conferences, product launches, and corporate celebrations.</p>
+                </div>
+            </div>
+            <div class="portfolio-item fashion">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Fashion</div>
+                    <h3>Fashion Films</h3>
+                    <p>High-fashion photography and videography for models, designers, and fashion brands.</p>
+                </div>
+            </div>
+            <div class="portfolio-item music">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Music</div>
+                    <h3>Music Videos</h3>
+                    <p>Creative music video production with innovative visual storytelling and cinematography.</p>
+                </div>
+            </div>
+            <div class="portfolio-item products">
+                <div class="portfolio-content">
+                    <div class="portfolio-category">Products</div>
+                    <h3>E-commerce Shoots</h3>
+                    <p>Professional product photography that drives sales and enhances brand perception.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="section-header">
+            <div class="section-badge">Testimonials</div>
+            <h2>What Our Clients Say<span class="section-subtitle">ABOUT US</span></h2>
+            <p>Don't just take our word for it - hear from our satisfied clients who trusted us with their precious moments.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Pottikkadai Production made our wedding day even more special! Their team was professional, creative, and captured every emotion perfectly. The final video was beyond our expectations. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">RP</div>
+                        <div class="author-info">
+                            <h4>Rajesh & Priya</h4>
+                            <p>Wedding Photography</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"We hired them for our company's product launch event. The quality of work was exceptional - from the cinematography to the final edit. They understood our brand perfectly and delivered stunning content on time."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AK</div>
+                        <div class="author-info">
+                            <h4>Arun Kumar</h4>
+                            <p>CEO, TechStart Solutions</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The pre-wedding shoot was an amazing experience! The team suggested beautiful locations and made us feel comfortable throughout. The photos turned out to be magazine-worthy. Thank you for the memories!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <h4>Suresh & Meera</h4>
+                            <p>Pre-Wedding Shoot</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Outstanding service for our baby's first birthday! They were patient with our little one and captured the most adorable moments. The album is our treasure. Worth every penny!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DL</div>
+                        <div class="author-info">
+                            <h4>Divya & Lakshman</h4>
+                            <p>Birthday Event Coverage</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Excellent product photography for our e-commerce store! The images are crisp, professional, and have significantly improved our conversion rate. They understand what sells online."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">VN</div>
+                        <div class="author-info">
+                            <h4>Vikram Narayanan</h4>
+                            <p>Owner, Craftify Store</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="quote-icon">"</div>
+                <div class="testimonial-content">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"They shot our first music video and it turned out spectacular! The creative vision, attention to detail, and professional execution exceeded all expectations. Looking forward to more collaborations!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AR</div>
+                        <div class="author-info">
+                            <h4>Aravind Raghav</h4>
+                            <p>Independent Artist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose">
+        <div class="section-header">
+            <div class="section-badge" style="background: rgba(255,255,255,0.2);">Why Choose Us</div>
+            <h2>What Makes Us<span class="section-subtitle">DIFFERENT</span></h2>
+            <p>We combine technical excellence with artistic vision to create stunning visual content that exceeds expectations.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">✓</div>
+                <h3>Verified Professionals</h3>
+                <p>Our team consists of highly skilled and certified photographers and videographers with years of experience.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📷</div>
+                <h3>Premium Equipment</h3>
+                <p>We use state-of-the-art cameras, drones, and lighting equipment to ensure the highest quality output.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Quick Turnaround</h3>
+                <p>Fast delivery without compromising quality. Get your edited photos and videos within the promised timeline.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3>Transparent Pricing</h3>
+                <p>No hidden costs or surprises. Clear pricing packages that fit various budgets without compromising quality.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎬</div>
+                <h3>Full Production</h3>
+                <p>End-to-end services from concept development to final delivery including editing and color grading.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🤝</div>
+                <h3>Client-Centered Approach</h3>
+                <p>We listen to your vision and work collaboratively to bring your ideas to life with personalized service.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="instagram-section">
+        <div class="instagram-content">
+            <h2>Follow Our Journey</h2>
+            <p>Stay connected with us on Instagram and YouTube! Get daily inspiration, behind-the-scenes content, latest projects, client stories, video tutorials, and exclusive photography tips. Join our growing community!</p>
+            <div class="instagram-buttons">
+                <a href="https://www.instagram.com/pottikkadaiproductions?igsh=MWV6YWd1NG9ncDcxeQ==" target="_blank" class="instagram-button">
+                    <span class="instagram-icon">📷</span> Follow on Instagram
+                </a>
+                <a href="https://www.youtube.com/@pottikkadaiproductions4663" target="_blank" class="instagram-button" style="background: #FF0000; box-shadow: 0 10px 30px rgba(255,0,0,0.3);">
+                    <span class="instagram-icon">📹</span> Subscribe on YouTube
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="contact-wrapper">
+            <div class="contact-info-section">
+                <div class="location-badge">📍 Based in Coimbatore, Tamil Nadu</div>
+                <h2>Let's Create Something Beautiful Together</h2>
+                <p>Ready to bring your vision to life? Get in touch with us today for a free consultation and quote. Based in Coimbatore and serving clients across Tamil Nadu, we're here to answer all your questions and help you plan your perfect shoot.</p>
+                <div class="contact-cards">
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📞</div>
+                        <div class="contact-card-content">
+                            <h3>Call or WhatsApp</h3>
+                            <p><a href="tel:9976405090">9976405090</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📧</div>
+                        <div class="contact-card-content">
+                            <h3>Email Us</h3>
+                            <p><a href="mailto:info@pottikkadaiproductions.com">info@pottikkadaiproductions.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">📍</div>
+                        <div class="contact-card-content">
+                            <h3>Location</h3>
+                            <p>Coimbatore, Tamil Nadu</p>
+                        </div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">🌐</div>
+                        <div class="contact-card-content">
+                            <h3>Website</h3>
+                            <p><a href="http://www.pottikkadaiproductions.com">www.pottikkadaiproductions.com</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="cta-box">
+                <h3>Get Free Quote</h3>
+                <p>Book quickly and effortlessly! Contact us for a personalized quote within 24 hours. Based in Coimbatore, serving clients across Tamil Nadu including Ooty, Valparai, Tiruppur, Erode, and Salem.</p>
+                <a href="tel:9976405090" class="cta-box-button">Call Now: +91 9976405090</a>
+                <div class="social-links" style="justify-content: center; margin-top: 2rem;">
+                    <a href="https://facebook.com/pottikkadaiproductions" target="_blank" title="Facebook">📘</a>
+                    <a href="https://www.instagram.com/pottikkadaiproductions?igsh=MWV6YWd1NG9ncDcxeQ==" target="_blank" title="Instagram">📷</a>
+                    <a href="https://www.youtube.com/@pottikkadaiproductions4663" target="_blank" title="YouTube">📹</a>
+                    <a href="https://twitter.com/pottikkadaiprod" target="_blank" title="Twitter">🐦</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <img src="logo.jpg" alt="Pottikkadai Productions Logo" class="footer-logo">
+                <p>We are Coimbatore's premier media production house, specializing in photography and videography services. With over 8 years of experience, we've helped thousands of clients across Tamil Nadu capture their most precious moments.</p>
+                <p>Creating stories that matter, one frame at a time.</p>
+                <p style="margin-top: 1rem; color: #8B2D5C; font-weight: 600;">Follow us: <a href="https://www.instagram.com/pottikkadaiproductions?igsh=MWV6YWd1NG9ncDcxeQ==" target="_blank" style="color: #E1306C;">@pottikkadaiproductions</a> | <a href="https://www.youtube.com/@pottikkadaiproductions4663" target="_blank" style="color: #FF0000;">YouTube</a></p>
+                <div class="social-links">
+                    <a href="https://facebook.com/pottikkadaiproductions" target="_blank" title="Facebook">📘</a>
+                    <a href="https://www.instagram.com/pottikkadaiproductions?igsh=MWV6YWd1NG9ncDcxeQ==" target="_blank" title="Instagram">📷</a>
+                    <a href="https://www.youtube.com/@pottikkadaiproductions4663" target="_blank" title="YouTube" style="background: rgba(255, 0, 0, 0.1);">📹</a>
+                    <a href="https://twitter.com/pottikkadaiprod" target="_blank" title="Twitter">🐦</a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="#services">Wedding Photography</a></li>
+                    <li><a href="#services">Pre-Wedding Shoots</a></li>
+                    <li><a href="#services">Event Coverage</a></li>
+                    <li><a href="#services">Corporate Videos</a></li>
+                    <li><a href="#rental-studio" style="color: #8B2D5C; font-weight: 600;">StudioRental Space</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3>Contact Info</h3>
+                <ul>
+                    <li>Phone: <a href="tel:9976405090">+91 9976405090</a></li>
+                    <li>Email: <a href="mailto:info@pottikkadaiproductions.com">info@pottikkadaiproductions.com</a></li>
+                    <li>Location: Coimbatore, Tamil Nadu</li>
+                    <li>Website: <a href="http://www.pottikkadaiproductions.com">www.pottikkadaiproductions.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pottikkadai Production. All rights reserved. | Capturing Moments, Creating Memories</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Functionality
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileNav = document.getElementById('mobileNav');
+        const mobileNavOverlay = document.getElementById('mobileNavOverlay');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function toggleMobileMenu() {
+            mobileMenuBtn.classList.toggle('active');
+            mobileNav.classList.toggle('active');
+            mobileNavOverlay.classList.toggle('active');
+            document.body.classList.toggle('menu-open');
+        }
+
+        function closeMobileMenu() {
+            mobileMenuBtn.classList.remove('active');
+            mobileNav.classList.remove('active');
+            mobileNavOverlay.classList.remove('active');
+            document.body.classList.remove('menu-open');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        mobileNavOverlay.addEventListener('click', closeMobileMenu);
+
+        // Close menu when clicking on a link
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', closeMobileMenu);
+        });
+
+        // Close menu on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeMobileMenu();
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 120;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
